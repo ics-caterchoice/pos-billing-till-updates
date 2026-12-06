@@ -1,8 +1,8 @@
-version: 1.0.39
+version: 1.0.40
 files:
-  - url: POS Billing Till Setup 1.0.39.exe
-    sha512: A7Ngl8+1cj36jqHUot6+s+V2GKYaz3jcvTDFVbOvtGMtYqPh38Q5+sr373DfQuVpGXDW0zZfg5+CsOPI9okoVA==
-    size: 85244019
-path: POS Billing Till Setup 1.0.39.exe
-sha512: A7Ngl8+1cj36jqHUot6+s+V2GKYaz3jcvTDFVbOvtGMtYqPh38Q5+sr373DfQuVpGXDW0zZfg5+CsOPI9okoVA==
-releaseDate: '2026-12-06T14:59:52.260Z'
+  - url: POS Billing Till Setup 1.0.40.exe
+    sha512: 0ewyp7jdODmK+IzHDG/LxIZpnVkQ67O/cE+zmI/yb3g5Raf5iHqQ2XLD1VGVgA78FxoGXe1j7uYdD/CdtEiCyw==
+    size: 85244153
+path: POS Billing Till Setup 1.0.40.exe
+sha512: 0ewyp7jdODmK+IzHDG/LxIZpnVkQ67O/cE+zmI/yb3g5Raf5iHqQ2XLD1VGVgA78FxoGXe1j7uYdD/CdtEiCyw==
+releaseDate: '2026-12-06T15:29:09.657Z'
