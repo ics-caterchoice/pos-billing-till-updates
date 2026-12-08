@@ -1,8 +1,8 @@
-version: 1.0.43
+version: 1.0.44
 files:
-  - url: POS Billing Till Setup 1.0.43.exe
-    sha512: 6h+xNecmSajjYcmGKHuWR4/FLnINsx0MB/dL/6XEjEU+pTzVzLW4bTM/vCLG064SX9tEhPeMdb0q/wWXjJlxhw==
-    size: 85245998
-path: POS Billing Till Setup 1.0.43.exe
-sha512: 6h+xNecmSajjYcmGKHuWR4/FLnINsx0MB/dL/6XEjEU+pTzVzLW4bTM/vCLG064SX9tEhPeMdb0q/wWXjJlxhw==
-releaseDate: '2026-12-08T08:31:16.747Z'
+  - url: POS Billing Till Setup 1.0.44.exe
+    sha512: zru60eL+BSvXz/7eC5MrOfWyAAdlKVxGX05qU69djUWHRhNRYPUHw3S0jCaK/FHg4Jx6KIr9TW5ECp6g+DJiEg==
+    size: 85250723
+path: POS Billing Till Setup 1.0.44.exe
+sha512: zru60eL+BSvXz/7eC5MrOfWyAAdlKVxGX05qU69djUWHRhNRYPUHw3S0jCaK/FHg4Jx6KIr9TW5ECp6g+DJiEg==
+releaseDate: '2026-12-08T09:12:59.744Z'
